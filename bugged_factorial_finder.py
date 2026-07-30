@@ -6,6 +6,6 @@ number = 6
 
 # Loop from 1 to number (inclusive) and multiply factorial by each number
 for i in range(1, number + 1):
-    factorial *= factorial * i
+    factorial *= i
 
 print(f"The factorial of {number} is {factorial}")
